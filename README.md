@@ -4,7 +4,7 @@
 
 I build and improve AI applications, from the inference running underneath to the workflows and interfaces people use. My experience spans production systems, agent development and applied research.
 
-[Portfolio](https://bajajku-github-io.vercel.app/) · [LinkedIn](https://ca.linkedin.com/in/kunal-bajaj1) · [Email](mailto:kunalbajaj20220@gmail.com)
+[Portfolio](https://bajajkunal.com/) · [LinkedIn](https://ca.linkedin.com/in/kunal-bajaj1) · [Email](mailto:kunalbajaj20220@gmail.com)
 
 ## Experience
 
